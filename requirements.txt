@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+httpx
+beautifulsoup4
+pydantic
+pydantic-settings
+prometheus-client
+aiolimiter
+pytest
+pytest-asyncio
+sqlalchemy
+aiosqlite
+tenacity
+python-dotenv
+sqlmodel
+apscheduler
